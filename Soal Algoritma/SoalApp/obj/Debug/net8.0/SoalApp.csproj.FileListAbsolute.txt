@@ -1,0 +1,14 @@
+/mnt/d/Maxxima/Soal Algoritma/soalApp/bin/Debug/net8.0/SoalApp
+/mnt/d/Maxxima/Soal Algoritma/soalApp/bin/Debug/net8.0/SoalApp.deps.json
+/mnt/d/Maxxima/Soal Algoritma/soalApp/bin/Debug/net8.0/SoalApp.runtimeconfig.json
+/mnt/d/Maxxima/Soal Algoritma/soalApp/bin/Debug/net8.0/SoalApp.dll
+/mnt/d/Maxxima/Soal Algoritma/soalApp/bin/Debug/net8.0/SoalApp.pdb
+/mnt/d/Maxxima/Soal Algoritma/soalApp/obj/Debug/net8.0/SoalApp.GeneratedMSBuildEditorConfig.editorconfig
+/mnt/d/Maxxima/Soal Algoritma/soalApp/obj/Debug/net8.0/SoalApp.AssemblyInfoInputs.cache
+/mnt/d/Maxxima/Soal Algoritma/soalApp/obj/Debug/net8.0/SoalApp.AssemblyInfo.cs
+/mnt/d/Maxxima/Soal Algoritma/soalApp/obj/Debug/net8.0/SoalApp.csproj.CoreCompileInputs.cache
+/mnt/d/Maxxima/Soal Algoritma/soalApp/obj/Debug/net8.0/SoalApp.dll
+/mnt/d/Maxxima/Soal Algoritma/soalApp/obj/Debug/net8.0/refint/SoalApp.dll
+/mnt/d/Maxxima/Soal Algoritma/soalApp/obj/Debug/net8.0/SoalApp.pdb
+/mnt/d/Maxxima/Soal Algoritma/soalApp/obj/Debug/net8.0/SoalApp.genruntimeconfig.cache
+/mnt/d/Maxxima/Soal Algoritma/soalApp/obj/Debug/net8.0/ref/SoalApp.dll
